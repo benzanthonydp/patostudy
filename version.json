@@ -1,8 +1,8 @@
 {
-  "version": "7.1.0",
+  "version": "7.1.1",
   "apk": "https://benzanthonydp.github.io/patostudy/patostudy.apk",
-  "apkSha": "b9a823c0529e2e57ad08ce8e0349778be28b5fdf42a402c9ba72ac80adead353",
+  "apkSha": "d4a0784501f0968cfaa444ab61fb64b051ece904ea00ccd8253e87f5f5552486",
   "ota": "https://benzanthonydp.github.io/patostudy/pato.bin",
-  "otaSha": "64bec1edc7c2ac464919bc06f48cc893bccd41e0a7b87be8a9148ddf3b53bddf",
+  "otaSha": "eba10e9eff50646dc44ff421f7341d8d21ebe5d856da69a74ebd84506cd13c22",
   "shellMin": 67
 }

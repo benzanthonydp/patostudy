@@ -10,9 +10,9 @@
    - version.json, .apk, and pato.bin are never cached or intercepted (always go directly to the network).
    - slides/ and guides/ are cached on demand (cache first, stored on HTTP 200). */
 const PREFIX = "patostudy-";
-const SHELL = "patostudy-7.1.4-9345620653";
-const SLIDES = "patostudy-slides-88bb1daa6c";
-const GUIDES = "patostudy-guides-00792a2145";
+const SHELL = "patostudy-7.1.5-82905685c9";
+const SLIDES = "patostudy-slides-7a7f8810cd";
+const GUIDES = "patostudy-guides-efcf3f890f";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 const SLIDE_PATH = new URL("slides/", self.registration.scope).pathname;
 const GUIDE_PATH = new URL("guides/", self.registration.scope).pathname;

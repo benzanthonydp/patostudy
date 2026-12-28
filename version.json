@@ -1,9 +1,9 @@
 {
-  "version": "7.2.1",
+  "version": "7.2.0",
   "apk": "https://benzanthonydp.github.io/patostudy/patostudy.apk",
-  "apkSha": "b1d799c6cd39cf3dc113e6379727b762d442cbd66d28e53c4bcd69e892bc914f",
+  "apkSha": "7250be43335b36ac0d30539ec70aed9b003e49fb1c82bd492375f898dd378861",
   "ota": "https://benzanthonydp.github.io/patostudy/pato.bin",
-  "otaSha": "fc7b1b2d4e48a9bbee3519c06ae743544e1f877f1b420dedaa82252ce056b8a8",
-  "shellMin": 78,
-  "news": "Tutorials, Tour, Three dots"
+  "otaSha": "04028804e461c38d7db811a45574712be47e41c2d18fb4b4c0558e3b555a2d69",
+  "shellMin": 77,
+  "news": ""
 }

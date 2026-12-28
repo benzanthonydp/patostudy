@@ -1,8 +1,9 @@
 {
-  "version": "7.1.7",
+  "version": "7.1.8",
   "apk": "https://benzanthonydp.github.io/patostudy/patostudy.apk",
-  "apkSha": "e32d1d83eb09d73a925b616a61985b428e7c63ae4cc669edee479523fd2222db",
+  "apkSha": "987a8902995994e8ce3ce068bed2b0f529a4713c050cc2056e91953029086ee6",
   "ota": "https://benzanthonydp.github.io/patostudy/pato.bin",
-  "otaSha": "fb838d8a4808feccd6e4a8b8bd551fe72e665b90e643dc134999bd95392c910f",
-  "shellMin": 72
+  "otaSha": "32e53497194693f5614a52ad2ca5b8db5b525d1f5df8411906613893927cf1ed",
+  "shellMin": 75,
+  "news": "Notes, ECG strips, References"
 }

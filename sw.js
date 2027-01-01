@@ -10,7 +10,7 @@
    - version.json, .apk, and pato.bin are never cached or intercepted (always go directly to the network).
    - slides/ and guides/ are cached on demand (cache first, stored on HTTP 200). */
 const PREFIX = "patostudy-";
-const SHELL = "patostudy-7.2.2-a239ced260";
+const SHELL = "patostudy-7.3.0-a53e8461e1";
 const SLIDES = "patostudy-slides-7a7f8810cd";
 const GUIDES = "patostudy-guides-1b7a58a6e5";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
@@ -52,6 +52,7 @@ self.addEventListener("fetch", e => {
   if (r.method !== "GET" || u.origin !== self.location.origin) return; /* fonts and other sites go straight to the network */
   if (u.pathname.endsWith("/version.json")) return; /* "Check for update" must always ask the server, never the cache */
   if (u.pathname.endsWith(".apk") || u.pathname.endsWith("/pato.bin")) return; /* Android APK and OTA payload always come from the server */
+  if (/\/(?:video|voice\d*)\//.test(u.pathname)) return; /* tutorial videos and voice tracks bypass the service worker */
   if (u.pathname.startsWith(SLIDE_PATH)) {
     e.respondWith(cacheFirst(SLIDES, r));
     return;

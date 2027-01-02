@@ -1,9 +1,9 @@
 {
-  "version": "7.3.0",
+  "version": "7.3.1",
   "apk": "https://benzanthonydp.github.io/patostudy/patostudy.apk",
-  "apkSha": "f63482d702e1d448087ecaa611b76d96a835001d87d2b0e7b654ac6157a035f3",
+  "apkSha": "1d839c46402645b564acf96adf7ed29e9d533f3bac64141f7697ad3d5c7ef49a",
   "ota": "https://benzanthonydp.github.io/patostudy/pato.bin",
-  "otaSha": "07f78104481504b7fa49d4188491c5f819c4d0f04b8f77798ad2030dfd58b0e8",
+  "otaSha": "611d6b14e2dbc3aa0bc4aa194bd10c6a855731bff1214c6100b5c2db8ab07731",
   "shellMin": 77,
-  "news": "Tour and tutorial videos, Natural walkthroughs"
+  "news": "Settings and Questions, Dynamic Island update pill"
 }
